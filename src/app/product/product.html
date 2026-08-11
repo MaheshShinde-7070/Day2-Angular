@@ -1,0 +1,11 @@
+<h2>Product List</h2>
+<button (click)="showProducts = !showProducts">
+    Show/Hide Products
+</button>
+<div *ngIf="showProducts">
+<ul>
+    <li *ngFor="let product of products">
+{{product | capitalize}}
+    </li>
+</ul>
+</div>
